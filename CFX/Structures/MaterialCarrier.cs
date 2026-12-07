@@ -43,6 +43,60 @@ namespace CFX.Structures
             get;
             set;
         }
-    }
 
+        /// <summary>
+        /// <para>** NOTE: ADDED in CFX 2.2 **</para>
+        /// The carrier vendor (optional)
+        /// </summary>
+        [CFX.Utilities.CreatedVersion("2.2")]
+        public string Vendor
+        {
+            get;
+            set;
+        }
+
+        /// <summary>
+        /// <para>** NOTE: ADDED in CFX 2.2 **</para>
+        /// The carrier model number (optional)
+        /// </summary>
+        [CFX.Utilities.CreatedVersion("2.2")]
+        public string ModelNumber
+        {
+            get;
+            set;
+        }
+
+        /// <summary>
+        /// <para>** NOTE: ADDED in CFX 2.2 **</para>
+        /// The carrier model revision (optional)
+        /// </summary>
+        [CFX.Utilities.CreatedVersion("2.2")]
+        public string ModelRevision
+        {
+            get;
+            set;
+        }
+
+        /// <summary>
+        /// <para>** NOTE: ADDED in CFX 2.2 **</para>
+        /// The carrier software version (optional)
+        /// </summary>
+        [CFX.Utilities.CreatedVersion("2.2")]
+        public string SoftwareVersion
+        {
+            get;
+            set;
+        }
+
+        /// <summary>
+        /// <para>** NOTE: ADDED in CFX 2.2 **</para>
+        /// The carrier firmware version (optional)
+        /// </summary>
+        [CFX.Utilities.CreatedVersion("2.2")]
+        public string FirmwareVersion
+        {
+            get;
+            set;
+        }
+    }
 }
