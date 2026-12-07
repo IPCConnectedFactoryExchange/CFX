@@ -20,6 +20,7 @@ namespace CFX.Structures
         {
             WorkOrderIdentifier = new WorkOrderIdentifier();
             CreatedDate = DateTime.Now;
+            PanelType = PanelType.Unspecified;
         }
 
         /// <summary>
@@ -166,6 +167,17 @@ namespace CFX.Structures
         /// Dependent Work Orders feed the supply of materials into upper level Work Orders.
         /// </summary>
         public List<WorkOrderIdentifier> DependsOn
+        {
+            get;
+            set;
+        }
+
+        /// <summary>
+        /// <para>** NOTE: ADDED in CFX 2.2 **</para>
+        /// Type of panel for this work order. If not specified, the default is "Unspecified"
+        /// </summary>
+        [CFX.Utilities.CreatedVersion("2.2")]
+        public PanelType PanelType
         {
             get;
             set;
